@@ -22,8 +22,8 @@
   ],
   "tier": "standard",
   "status": "partial",
-  "cutoff_date": "2026-11-28",
-  "updated": "2026-11-28",
+  "cutoff_date": "2026-11-29",
+  "updated": "2026-11-29",
   "summary": "森林日常由被窝、衣装、手作与群像分工落到产品；官方功能证据清楚，近期讨论可核，规模与增长因果未知。",
   "owner": {
     "creator": null,
@@ -161,6 +161,14 @@
       "type": "fact",
       "sources": [
         "AG01"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "event": "官方公告艾斯弥尔自当日起与瑞宝在城市乐园泡泡街见面；具体演出时间依小程序排期，未核实际场次/人数/销售",
+      "type": "self_report",
+      "sources": [
+        "AR01"
       ]
     }
   ],
@@ -430,8 +438,8 @@
     {
       "claim": "把角色互动扩展到歌曲/MV、乐园和商品，但不将内容曝光等同成交",
       "type": "inference",
-      "evidence": "6/18乐园亮相、10/29上线公告与11/4剧照发布可核；日本单店产品榜单提供有限渠道观察；11/7又见舞蹈视频上线文字公告（未播放），11/2品牌供稿进一步说明产品配置。；11/9再公告上海快闪计划，把当期系列放入线下场景。",
-      "boundary": "未播放MV或取得跨渠道转化与对照组；不能证明歌曲、乐园或角色设定贡献多少销售；快闪尚未开幕，预约制不证明已预约人数、现场体验或销售增量。",
+      "evidence": "6/18乐园亮相、10/29上线公告与11/4剧照发布可核；日本单店产品榜单提供有限渠道观察；11/7又见舞蹈视频上线文字公告（未播放），11/2品牌供稿进一步说明产品配置。；11/9再公告上海快闪计划，把当期系列放入线下场景。；11/28官方又公告艾斯弥尔与瑞宝在城市乐园相遇，群像角色互动延展到线下。",
+      "boundary": "未播放MV或取得跨渠道转化与对照组；上海快闪已过原计划11/26结束日，不能写仍未开幕。11/28乐园公告是官方自述，具体场次待小程序排期，未核实际到访/销售；预约与节目计划均不证明销售增量。",
       "sources": [
         "W03",
         "W04",
@@ -439,7 +447,8 @@
         "W01",
         "K01",
         "K02",
-        "M01"
+        "M01",
+        "AR01"
       ]
     },
     {
@@ -497,7 +506,8 @@
     "2026-11-25：V53/V54英文仅附V04仍未过，额脸、比例、肢体与渐层缺口；小红书当前连接Unknown tool，固定两组未执行、实读0页。首页原11/19评价已不在展示区，本日不声称重读，无新增用户样本。 U02旧帖重新实读1篇，同一帖不增独立用户；标题全网断货不采纳。",
     "2026-11-26：英文附官方V04的V55/V56仍未过，额脸/圆腮/短身肢体和渐层缺口。浏览器Unknown tool，两组小红书站内查询未执行、实读0页。新读辨款页仅文字未播放，不核重量真伪销量；未新增购买用户样本。",
     "2026-11-27：中文附官方V04的V57/V58仍未过，额脸/圆腮/短身肢体和渐层缺口。浏览器Unknown tool，两组小红书站内查询未执行、实读0页。本日无新购买/讨论样本；其他IP评价排除。",
-    "2026-11-28：英文附官方V04的V59/V60仍未过，额脸/圆腮/短身肢体和渐层缺口。浏览器Unknown tool，两组小红书站内查询未执行、实读0页。本日无新购买/讨论样本；其他IP评价排除。"
+    "2026-11-28：英文附官方V04的V59/V60仍未过，额脸/圆腮/短身肢体和渐层缺口。浏览器Unknown tool，两组小红书站内查询未执行、实读0页。本日无新购买/讨论样本；其他IP评价排除。",
+    "2026-11-29：英文附官方V04的V61/V62仍未过，额脸/圆腮/短身肢体和渐层缺口。浏览器Unknown tool，两组小红书站内查询未执行、实读0页。本日无本IP新购买/讨论样本；新读韩国其他IP匿名意向主帖1页，不能移用。"
   ],
   "sources": [
     {
@@ -3278,22 +3288,108 @@
       ],
       "access": "partial",
       "notes": "正文11/20—30、11—21KST、圣水Square Portal及11/17预约规则，发布日期未知。未登录预约、查订单或实读新用户帖，不能从规则推满额或热度规模。"
+    },
+    {
+      "id": "AR01",
+      "title": "官方公告艾斯弥尔加入城市乐园相遇",
+      "url": "https://www.sina.cn/news/detail/5370288441132623.html",
+      "publisher": "www.sina.cn",
+      "published": "2026-11-28",
+      "observed": "2026-11-29",
+      "event_date": "2026-11-28",
+      "access": "partial",
+      "notes": "实读认证账号POPMART泡泡玛特主帖，18:00发布，自述Iceymel为温柔耐心的企鹅/森林毛绒手作家，并宣布自11/28起与Bearibo在城市乐园泡泡街见面；具体时间以小程序演出排期为准。未查当日排期、到场、人数或销售，图未打开。不能与已过11/26计划结束日的上海快闪混同；艾斯弥尔属同一群像，不另立IP。"
+    },
+    {
+      "id": "AR02",
+      "title": "日本官方店今日可见的缓存汇总期",
+      "url": "https://www.rakuten.co.jp/pop-mart-japan/",
+      "publisher": "www.rakuten.co.jp",
+      "published": null,
+      "observed": "2026-11-29",
+      "event_date": [
+        "2026-11-21",
+        "2026-11-27"
+      ],
+      "access": "partial",
+      "notes": "11/29实际打开仍标11/28更新、11/21—27汇总，本系列第8位3520JPY起；不是11/29新更新榜。指标/销量未知，不推跨日增长。当前Nyota、THE MONSTERS及Hirono评价排除，无本IP新增购买样本。"
+    },
+    {
+      "id": "AR03",
+      "title": "Nommi动态促销页版本差异",
+      "url": "https://gotoptoy.com/zh/pages/nommi",
+      "publisher": "gotoptoy.com",
+      "published": null,
+      "observed": "2026-11-29",
+      "event_date": null,
+      "access": "partial",
+      "notes": "同日初次打开为英文Pinky Energy26.99USD起，后次实际打开为中文黑五版12.37USD起、划线22.49，Gummy Plan手机挂饰10USD起、惊喜袋16.99USD起；不同SKU和页版本分别记录，不拼合成增长/销量或中国现价。站点TOPTOY标签不证明授权、MINISO自有/签约或版权关系，独立需求缺。"
+    },
+    {
+      "id": "AR04",
+      "title": "Tree Village合作快闪主办计划",
+      "url": "https://tree-village.jp/news/014499.html",
+      "publisher": "tree-village.jp",
+      "published": null,
+      "observed": "2026-11-29",
+      "event_date": [
+        "2026-11-20",
+        "2027-02-11"
+      ],
+      "access": "partial",
+      "notes": "东京11/20—12/3、博多11/25—12/11、大阪11/27—12/11、横滨2027/1/27—2/11；计划和入场规则不证明到访、售罄/补货。图未打开；合作的第三方艺术家角色不能全部认作三丽鸥自有。"
+    },
+    {
+      "id": "AR05",
+      "title": "NonNon厂商奖品登场计划",
+      "url": "https://www.taito.co.jp/prize/0480418300",
+      "publisher": "www.taito.co.jp",
+      "published": null,
+      "observed": "2026-11-29",
+      "event_date": "2026-11-28",
+      "access": "partial",
+      "notes": "原始厂商文本约58cm、全1种、11/28起依次登场；日期已过不证明各店已入荷或销量。NonNon属于PUPPET SUNSUN角色群，不拆成独立IP。图片未打开。"
+    },
+    {
+      "id": "AR06",
+      "title": "MINITEEN韩文活动通知",
+      "url": "https://weverse.io/seventeen/notice/40906?hl=ko",
+      "publisher": "weverse.io",
+      "published": null,
+      "observed": "2026-11-29",
+      "event_date": [
+        "2026-11-20",
+        "2026-11-30"
+      ],
+      "access": "partial",
+      "notes": "公开韩文正文11/20—30、11—21KST、圣水Square Portal、11/17预约规则；发布日未知。未登录预约或核实际到访/销售，多语同公告只计一家族。"
+    },
+    {
+      "id": "AR07",
+      "title": "匿名用户预约与先网购意向",
+      "url": "https://theqoo.net/seventeen/4418375718",
+      "publisher": "theqoo.net",
+      "published": "2026-11-26",
+      "observed": "2026-11-29",
+      "event_date": "2026-11-28",
+      "access": "partial",
+      "notes": "实际读1页韩文主帖，09:03发布、显示账号무명의 더쿠，自述已预约周六11时，担心雪人钥匙扣/徽章套缺货，考虑先网购。仅预约及购买意向自述，不是实到/订单/售罄。显示9条评论计数，评论正文未加载，未读未引用。匿名单例、订单及人口属性未核，非代表样本。"
     }
   ],
-  "archive": "research/ribodiary/2026-11-28/index.html",
-  "web_url": "https://ashlandkrug878-wq.github.io/ip/research/ribodiary/2026-11-28/",
-  "report_url": "https://ashlandkrug878-wq.github.io/ip/research/ribodiary/2026-11-28/",
+  "archive": "research/ribodiary/2026-11-29/index.html",
+  "web_url": "https://ashlandkrug878-wq.github.io/ip/research/ribodiary/2026-11-29/",
+  "report_url": "https://ashlandkrug878-wq.github.io/ip/research/ribodiary/2026-11-29/",
   "prompt_validation": {
     "status": "partial",
-    "mode": "旧V2英文附图有限身份近似；本日V59/V60英文仅附官方V04仍revise",
+    "mode": "旧V2英文附图有限身份近似；本日V61/V62英文仅附官方V04仍revise",
     "scope": "V04森林欢聚日蓝背带裤瑞宝挂件，可见微侧倾全身的二维身份转绘；排除摄影场景及文字，不证明有官方2D母版",
     "strict_flat_fill": "not_passed",
     "text_only": "English V10/V11 tested_not_passed",
     "stability": "one_repeat_observed_differences_not_validated",
-    "tests": "research/ribodiary/2026-11-28/prompt-tests.json",
-    "checkpoint": "research/ribodiary/2026-11-28/selection-and-progress.json",
+    "tests": "research/ribodiary/2026-11-29/prompt-tests.json",
+    "checkpoint": "research/ribodiary/2026-11-29/selection-and-progress.json",
     "usable_prior_test": "ribodiary-bearibo-flat-ref-v2",
     "chinese_reference": "V6/V7/V17/V18/V37/V38/V47/V48/V51/V52/V57/V58 tested_not_passed",
-    "reference_latest": "English V59/V60 single V04 revise; Chinese V57/V58 revise"
+    "reference_latest": "English V61/V62 single V04 revise; Chinese V57/V58 revise"
   }
 }

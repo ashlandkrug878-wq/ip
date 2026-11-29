@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-29",
+  "queries": [
+    "RiboDiary 瑞宝 2026 11月29日",
+    "名创优品 TOP TOY Nommi 2026 11月 新品",
+    "サンリオ パペットスンスン 2026 11月29日",
+    "미니틴 2026 11월 팝업 후기"
+  ],
+  "windows": [
+    [
+      "2026-11-23",
+      "2026-11-29"
+    ],
+    [
+      "2026-10-31",
+      "2026-11-29"
+    ]
+  ],
+  "excluded": [
+    "旧年/8月财报与9月/6月活动超窗，不移用集团数字",
+    "搜索相对日期与正文不一致时以正文为准",
+    "官方店其他IP评价全部排除；旧用户证据不冒充今日重读",
+    "主办/厂商计划与转载非独立需求",
+    "Nommi先后页版本不同，不拼合成当前中国价格或销量"
+  ],
+  "xiaohongshu": {
+    "queries": [
+      {
+        "query": "RiboDiary 品牌介绍",
+        "status": "blocked",
+        "executed": false
+      },
+      {
+        "query": "RiboDiary 产品汇总",
+        "status": "blocked",
+        "executed": false
+      }
+    ],
+    "reason": "本轮fresh browser bootstrap Unknown tool(browser.js)，停止该依赖",
+    "read_pages": 0,
+    "accounts": []
+  },
+  "sanrio_xiaohongshu": "skipped_by_user",
+  "user_sample": {
+    "new_ribodiary_purchase_count": 0,
+    "rechecked_ribodiary_purchase_count": 0,
+    "new_discussion_text_pages": 1,
+    "subject": "MINITEEN",
+    "source": "AR07",
+    "account": "무명의 더쿠",
+    "visible_date": "2026-11-26 09:03",
+    "comments_body_read": 0,
+    "visible_comment_count": 9,
+    "note": "匿名自述周六11时预约/先网购意向，不是到访、购买、售罄；单帖不代表韩国整体"
+  }
+}
