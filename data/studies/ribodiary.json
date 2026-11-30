@@ -22,8 +22,8 @@
   ],
   "tier": "standard",
   "status": "partial",
-  "cutoff_date": "2026-11-29",
-  "updated": "2026-11-29",
+  "cutoff_date": "2026-11-30",
+  "updated": "2026-11-30",
   "summary": "森林日常由被窝、衣装、手作与群像分工落到产品；官方功能证据清楚，近期讨论可核，规模与增长因果未知。",
   "owner": {
     "creator": null,
@@ -507,7 +507,8 @@
     "2026-11-26：英文附官方V04的V55/V56仍未过，额脸/圆腮/短身肢体和渐层缺口。浏览器Unknown tool，两组小红书站内查询未执行、实读0页。新读辨款页仅文字未播放，不核重量真伪销量；未新增购买用户样本。",
     "2026-11-27：中文附官方V04的V57/V58仍未过，额脸/圆腮/短身肢体和渐层缺口。浏览器Unknown tool，两组小红书站内查询未执行、实读0页。本日无新购买/讨论样本；其他IP评价排除。",
     "2026-11-28：英文附官方V04的V59/V60仍未过，额脸/圆腮/短身肢体和渐层缺口。浏览器Unknown tool，两组小红书站内查询未执行、实读0页。本日无新购买/讨论样本；其他IP评价排除。",
-    "2026-11-29：英文附官方V04的V61/V62仍未过，额脸/圆腮/短身肢体和渐层缺口。浏览器Unknown tool，两组小红书站内查询未执行、实读0页。本日无本IP新购买/讨论样本；新读韩国其他IP匿名意向主帖1页，不能移用。"
+    "2026-11-29：英文附官方V04的V61/V62仍未过，额脸/圆腮/短身肢体和渐层缺口。浏览器Unknown tool，两组小红书站内查询未执行、实读0页。本日无本IP新购买/讨论样本；新读韩国其他IP匿名意向主帖1页，不能移用。",
+    "2026-11-30：V63/V64英文仅附V04仍未过，脸区/圆腮/头身裤腿/左臂/渐层偏差。当前浏览器Unknown tool，两组小红书查询未执行实读0页。本IP新用户0，MINITEEN重读同一匿名意向帖不增样本；官方店本次正文未取到本IP榜位/评价，未知而非下降。"
   ],
   "sources": [
     {
@@ -3374,22 +3375,124 @@
       "event_date": "2026-11-28",
       "access": "partial",
       "notes": "实际读1页韩文主帖，09:03发布、显示账号무명의 더쿠，自述已预约周六11时，担心雪人钥匙扣/徽章套缺货，考虑先网购。仅预约及购买意向自述，不是实到/订单/售罄。显示9条评论计数，评论正文未加载，未读未引用。匿名单例、订单及人口属性未核，非代表样本。"
+    },
+    {
+      "id": "AS01",
+      "title": "品牌乐园群像公告复核",
+      "url": "https://www.sina.cn/news/detail/5370288441132623.html",
+      "publisher": "www.sina.cn",
+      "published": "2026-11-28",
+      "observed": "2026-11-30",
+      "event_date": "2026-11-28",
+      "access": "partial",
+      "claim_type": "official_self_report",
+      "notes": "认证品牌主帖18:00发布，11/28起企鹅艾斯弥尔与瑞宝在城市乐园泡泡街相遇，实际时间以小程序排期为准。本轮只读文字，未查排期、实到、人数和销售；图未开，同一群像不另立IP。"
+    },
+    {
+      "id": "AS02",
+      "title": "日本官方店本次正文覆盖限制",
+      "url": "https://www.rakuten.co.jp/pop-mart-japan/",
+      "publisher": "www.rakuten.co.jp",
+      "published": null,
+      "observed": "2026-11-30",
+      "event_date": null,
+      "access": "partial",
+      "claim_type": "official_self_report",
+      "notes": "本轮打开得到商品目录，正文检索Ribo、集計、レビュー未找到；不沿用昨日第8位或汇总期作今日可见值。不能推该系列消失、停售或排名下跌。今日本IP新购买评价0。"
+    },
+    {
+      "id": "AS03",
+      "title": "Nommi促销集合复核",
+      "url": "https://gotoptoy.com/zh/pages/nommi",
+      "publisher": "gotoptoy.com",
+      "published": null,
+      "observed": "2026-11-30",
+      "event_date": null,
+      "access": "partial",
+      "claim_type": "retailer_claim",
+      "notes": "本轮中文页Pinky Energy12.37USD起、划线22.49，手机挂饰10USD起、惊喜袋16.99USD起为不同SKU；不推销量/中国现价。站点自称TOPTOY及Original Characters分类不是合同或版权证明，MINISO自有/签约及第三方授权关系仍待核。"
+    },
+    {
+      "id": "AS04",
+      "title": "Tree Village合作计划复核",
+      "url": "https://tree-village.jp/news/014499.html",
+      "publisher": "tree-village.jp",
+      "published": null,
+      "observed": "2026-11-30",
+      "event_date": [
+        "2026-11-20",
+        "2027-02-11"
+      ],
+      "access": "partial",
+      "claim_type": "official_self_report",
+      "notes": "东京11/20—12/3、博多11/25—12/11、大阪11/27—12/11、横滨2027/1/27—2/11；只核计划/规则，不认定已售罄、补货或客流。第三方合作角色不都归三丽鸥，图片未开。"
+    },
+    {
+      "id": "AS05",
+      "title": "TAITO NonNon原始规格",
+      "url": "https://www.taito.co.jp/prize/0480418300",
+      "publisher": "www.taito.co.jp",
+      "published": null,
+      "observed": "2026-11-30",
+      "event_date": "2026-11-28",
+      "access": "partial",
+      "claim_type": "official_self_report",
+      "notes": "11/28起顺次登场计划、约58cm全1种，厂商明确入荷可能延期/变化；日期到达不证明各店实际入荷或抓取量。NonNon属PUPPET SUNSUN群像，不拆独立IP；图未开。"
+    },
+    {
+      "id": "AS06",
+      "title": "MINITEEN韩文官方计划复核",
+      "url": "https://weverse.io/seventeen/notice/40906?hl=ko",
+      "publisher": "weverse.io",
+      "published": null,
+      "observed": "2026-11-30",
+      "event_date": [
+        "2026-11-20",
+        "2026-11-30"
+      ],
+      "access": "partial",
+      "claim_type": "official_self_report",
+      "notes": "11/20—30、11—21KST、圣水Square Portal、11/17预约规则；今日只是计划最后一天，尚不能证明已经闭场或实际订单。发布日期未知，不登录或预约。"
+    },
+    {
+      "id": "AS07",
+      "title": "同一匿名意向帖复核不增样本",
+      "url": "https://theqoo.net/seventeen/4418375718",
+      "publisher": "theqoo.net",
+      "published": "2026-11-26",
+      "observed": "2026-11-30",
+      "event_date": "2026-11-28",
+      "access": "partial",
+      "claim_type": "user_self_report",
+      "notes": "重读同一韩文主帖1页，账号무명의 더쿠，09:03，自述周六11时预约及担心钥匙扣/徽章套缺货、考虑先网购。与AR07同一人同一帖，本日新增独立样本0。不能因预约日期已过推实到、订单或售罄；9条评论仅见计数，正文未读，匿名非代表样本。"
+    },
+    {
+      "id": "AS08",
+      "title": "入荷聚合页日期与库存局限",
+      "url": "https://charagoo.jp/shop/ishikawa/4d78f11b5e/",
+      "publisher": "charagoo.jp",
+      "published": "2026-10-06",
+      "observed": "2026-11-30",
+      "event_date": "2026-11-30",
+      "access": "partial",
+      "claim_type": "aggregator_claim",
+      "notes": "搜索摘要标今日、列表NonNon写11/30；实际打开正文标10/6及设置信息更新10/6，并声明入荷日以商品发售日为基础、各店可偏移、实际库存可能不同。后次打开列表仍见NonNon11/30，不能把聚合列表当门店实到或独立需求证据。发布日期超30日窗，作为排除与方法边界记录，不计新热度。"
     }
   ],
-  "archive": "research/ribodiary/2026-11-29/index.html",
-  "web_url": "https://ashlandkrug878-wq.github.io/ip/research/ribodiary/2026-11-29/",
-  "report_url": "https://ashlandkrug878-wq.github.io/ip/research/ribodiary/2026-11-29/",
+  "archive": "research/ribodiary/2026-11-30/index.html",
+  "web_url": "https://ashlandkrug878-wq.github.io/ip/research/ribodiary/2026-11-30/",
+  "report_url": "https://ashlandkrug878-wq.github.io/ip/research/ribodiary/2026-11-30/",
   "prompt_validation": {
     "status": "partial",
-    "mode": "旧V2英文附图有限身份近似；本日V61/V62英文仅附官方V04仍revise",
+    "mode": "旧V2英文附图有限身份近似；本日V63/V64英文仅附官方V04仍revise",
     "scope": "V04森林欢聚日蓝背带裤瑞宝挂件，可见微侧倾全身的二维身份转绘；排除摄影场景及文字，不证明有官方2D母版",
     "strict_flat_fill": "not_passed",
     "text_only": "English V10/V11 tested_not_passed",
     "stability": "one_repeat_observed_differences_not_validated",
-    "tests": "research/ribodiary/2026-11-29/prompt-tests.json",
-    "checkpoint": "research/ribodiary/2026-11-29/selection-and-progress.json",
+    "tests": "research/ribodiary/2026-11-30/prompt-tests.json",
+    "checkpoint": "research/ribodiary/2026-11-30/selection-and-progress.json",
     "usable_prior_test": "ribodiary-bearibo-flat-ref-v2",
     "chinese_reference": "V6/V7/V17/V18/V37/V38/V47/V48/V51/V52/V57/V58 tested_not_passed",
-    "reference_latest": "English V61/V62 single V04 revise; Chinese V57/V58 revise"
+    "reference_latest": "English V63/V64 single V04 revise; Chinese V57/V58 revise"
   }
 }
