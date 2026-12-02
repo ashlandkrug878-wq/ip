@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-02",
+  "standard": "chaowan-ip-study v0.3 standard unchanged",
+  "subject_id": "ribodiary",
+  "status": "partial",
+  "new_ip_count": 0,
+  "selected_reason": "先续作V65/V66未过的同一V04，不冒称今日最热门",
+  "previous_checkpoint": "../2026-12-01/selection-and-progress.json",
+  "window_7d": [
+    "2026-11-26",
+    "2026-12-02"
+  ],
+  "window_30d": [
+    "2026-11-03",
+    "2026-12-02"
+  ],
+  "dedup": {
+    "studies_count": 43,
+    "pochacco_exists": true,
+    "group_dedup": "瑞宝与艾斯弥尔等同属RiboDiary；不同语言/地区/渠道不重复"
+  },
+  "target": "V04森林欢聚日蓝背带裤瑞宝挂件，可见倾头全身的二维研究转绘；排除摄影场景与文字，不证明有官方2D母版",
+  "reference": {
+    "id": "V04",
+    "url": "https://prod-global-biz.popmart.com/globalAdmin/1792747010610_51f8ba8bb40b10288601ff9b8472c7ec.jpg",
+    "size": [
+      1200,
+      1200
+    ],
+    "sha256": "cdd969500b9d0a58a91e3fb7535d20ad685475c7ebf11e440dd5373e95de7184",
+    "observed": "2026-12-02",
+    "preparation": "本轮重新取得并实际打开完整原图，无裁切，两次唯一图像输入；公开仅外链"
+  },
+  "new_tests": [
+    {
+      "prompt_id": "ribodiary-bearibo-flat-ref-v67",
+      "version": 67,
+      "subject_id": "ribodiary",
+      "carrier": "平面研究转绘",
+      "language": "zh",
+      "input_mode": "reference_image",
+      "reference_image_ids": [
+        "V04"
+      ],
+      "exact_prompt": "请把附图中唯一角色的可见投影忠实转绘为纯平面色块图。保持原照片的倾头方向、全身轮廓、遮挡关系和头身比例，不改成站直的通用吉祥物。大金棕头向画面左下倾，双耳深棕；短而不规则的额缘围住紧凑的奶油色脸，桃色腮颊在外轮廓前突，不是贴两个大圆腮红。眼睛小而椭圆，深色眼珠、棕色眼缘，每眼仅一个浅色连接四瓣亮点；小红棕椭圆鼻，鼻下只有极短闭口痕。躯干短，奶油色与浅黄横条上衣，红领巾的两条尾巴在画面右侧头后；深靛蓝背带短裤，两条窄背带、两个小棕扣、极细暗赭短虚线缝线、卷裤脚，脚只微露。左肘向内折、左掌向内，右臂外伸。所有轮廓按原图，不拉长裤腿，不把脸拉成宽平面具，不加手指缺口、眉毛、脸部皱纹或背面零件。去掉全部文字、糖果、草地和景物，纯白底。使用电脑矢量路径封闭色块的视觉语言，细棕轮廓线，每个色区只有一个完全均匀的实色。金棕、奶油、桃、红、深棕、靛蓝各区域从边到中心都没有任何色调变化。严禁渐变、明暗、投影、高光反光、毛发纹、布纹、纸纹、噪点、三维材质。",
+      "tested_at": "2026-12-02",
+      "status": "revise",
+      "strict_flat_fill": "not_passed",
+      "generated_file": null,
+      "actual_generated_filename": "exec-79979019-4271-4210-a69d-977dec479d71.png",
+      "generation_observed": true,
+      "checks": {
+        "identity": "同款组合可辨但未过",
+        "silhouette": "长额平脸与大圆腮，身裤腿和露脚偏长",
+        "face": "连接高光变尖长花瓣，嘴弧明显，脸区前突不足",
+        "colors": "金棕偏橙，主体仍有渐层",
+        "pose": "倾头右臂外伸保留，左掌贴身圆球不符内折",
+        "structure": "粗描边及粗亮缝线突出，服装简化",
+        "render": "均匀实色未实现，主体明暗和白底细纹仍见"
+      },
+      "revision_reason": "本轮改中文矢量封闭实色描述，语言与英文分开测试"
+    },
+    {
+      "prompt_id": "ribodiary-bearibo-flat-ref-v68",
+      "version": 68,
+      "subject_id": "ribodiary",
+      "carrier": "平面研究转绘",
+      "language": "zh",
+      "input_mode": "reference_image",
+      "reference_image_ids": [
+        "V04"
+      ],
+      "exact_prompt": "请把附图中唯一角色的可见投影忠实转绘为纯平面色块图。保持原照片的倾头方向、全身轮廓、遮挡关系和头身比例，不改成站直的通用吉祥物。大金棕头向画面左下倾，双耳深棕；短而不规则的额缘围住紧凑的奶油色脸，桃色腮颊在外轮廓前突，不是贴两个大圆腮红。眼睛小而椭圆，深色眼珠、棕色眼缘，每眼仅一个浅色连接四瓣亮点；小红棕椭圆鼻，鼻下只有极短闭口痕。躯干短，奶油色与浅黄横条上衣，红领巾的两条尾巴在画面右侧头后；深靛蓝背带短裤，两条窄背带、两个小棕扣、极细暗赭短虚线缝线、卷裤脚，脚只微露。左肘向内折、左掌向内，右臂外伸。所有轮廓按原图，不拉长裤腿，不把脸拉成宽平面具，不加手指缺口、眉毛、脸部皱纹或背面零件。去掉全部文字、糖果、草地和景物，纯白底。使用电脑矢量路径封闭色块的视觉语言，细棕轮廓线，每个色区只有一个完全均匀的实色。金棕、奶油、桃、红、深棕、靛蓝各区域从边到中心都没有任何色调变化。严禁渐变、明暗、投影、高光反光、毛发纹、布纹、纸纹、噪点、三维材质。\n修订：上一张描边过粗，头和手脚偏橙，眼内亮点拉成花瓣星形，脸区偏宽平，腮颊圆盘过大，身裤腿偏长，左掌变圆球。请把轮廓线改为极细暗棕，主体恢复原图柔和金棕色。每只眼只用一个很小的连通四瓣浅色形，不画长尖瓣或多个分离圆点。按原图缩短额部下垂与身裤长度，保留脸颊前突的小体块边缘，恢复左肘向内弯、掌朝内的投影。嘴改成更短、更浅的闭口痕。缝线只用细暗赭虚线。所有封闭色块内从边到中心只能有同一种颜色，尤其头耳、脸、腮、手脚、红巾和裤装，不允许任何明暗过渡；白底不许有细纹。仍只依据原照片这一张参考，不改目标。",
+      "tested_at": "2026-12-02",
+      "status": "revise",
+      "strict_flat_fill": "not_passed",
+      "generated_file": null,
+      "actual_generated_filename": "exec-0ac22dad-9c9c-4616-9eb6-87c202d46b75.png",
+      "generation_observed": true,
+      "checks": {
+        "identity": "有限同款近似仍未过",
+        "silhouette": "毛缘变尖碎，额脸、圆腮及短身裤腿关系不同",
+        "face": "连接亮点缩小、嘴变短浅，脸区仍平宽",
+        "colors": "金棕较柔和但主体仍明暗变化",
+        "pose": "左臂仍贴身大圆掌，原内折未到位",
+        "structure": "描边缝线变细，背带按钮框突出，裤脚体块仍偏离",
+        "render": "渐层与底纹仍在，严格平涂未通过"
+      },
+      "revision_reason": "针对V67粗描边、偏橙、尖瓣高光、圆腮、长身、左臂及渐层追加修订；仍仅附V04，不输入V67"
+    }
+  ],
+  "test_count_including_history": 68,
+  "prompt_validation": {
+    "limited_prior": "V2 English + official V04 identity approximation only",
+    "english_latest": "V65/V66 revise",
+    "chinese_latest": "V67/V68 revise",
+    "text_only": "English V10/V11 tested_not_passed",
+    "strict_flat_fill": "not_passed",
+    "stability": "not_validated",
+    "formal_usable_new_prompts": []
+  },
+  "publication": {
+    "status": "checkpoint_only",
+    "formal_card_updated": false,
+    "index_changed": false,
+    "html_published": false,
+    "images_published": false,
+    "prompt_downloads_published": false,
+    "reason": "执行运行时两次替换，随后执行环境明确不可用；大型树对象操作结果未知，远端main仍为12/1提交。未继续重试完整上传。两张真实图已在对话生成并看图，文件当前无法取出，generated_file=null不冒充可下载。仅将本记录以新的小文件安全保存。",
+    "prior_head": "a2dbf9a0573a8142230359928ad601cf9e03d147",
+    "prior_report": "https://ashlandkrug878-wq.github.io/ip/research/ribodiary/2026-12-01/",
+    "local_draft_recovery": "run1202/repo/research/ribodiary/2026-12-02/（中断前已生成，当前不可访问，不作为可靠已发布位置）"
+  },
+  "validation_before_interruption": {
+    "card": "PASS structure and vocab only",
+    "build_index": "unchanged; all IDs retained including species",
+    "json": "parsed",
+    "html": "paired tags unique IDs anchors passed",
+    "prompt_fulltext": "actual inputs equal JSON/TXT; formal V2 unchanged",
+    "images": "WebP q80 max768; V67 23852B and V68 20980B; files not uploaded",
+    "source_of_truth": "本轮从GitHub重新取得规则、索引、43张卡及12/1检查点"
+  },
+  "candidates": [
+    {
+      "subject_id": "ribodiary",
+      "category": "泡泡玛特",
+      "selected": true,
+      "qualified": true,
+      "sources": [
+        "AU01",
+        "U02（既有11/4中文独立主帖，本轮未重读）"
+      ],
+      "strength": "官方乐园公告+窗内历史少量独立自述；本日新用户0，不证明最热门"
+    },
+    {
+      "subject_id": "nommi",
+      "aliases": [
+        "Nommi",
+        "ノミー",
+        "糯米儿"
+      ],
+      "category": "名创优品/TOP TOY观察",
+      "selected": false,
+      "qualified": false,
+      "sources": [
+        "AU03"
+      ],
+      "reason": "新增日本官方SKU公告，但仅供给计划，独立需求缺；MINISO版权/签约/买断或授权合同未核"
+    },
+    {
+      "subject_id": "sanrio-existing-characters",
+      "category": "三丽鸥",
+      "selected": false,
+      "qualified": false,
+      "sources": [
+        "AU04"
+      ],
+      "reason": "单SKU库存自述及未来线上计划，数量未知，既有角色跨联名不重复立项"
+    },
+    {
+      "subject_id": "puppet-sunsun",
+      "category": "日本其他",
+      "selected": false,
+      "qualified": false,
+      "sources": [
+        "AU05",
+        "AU08"
+      ],
+      "reason": "音乐供给报道及节目节点，不证明实际演出、播放或需求规模；所回溯节目页未匹配角色"
+    },
+    {
+      "subject_id": "miniteen",
+      "category": "韩国",
+      "selected": false,
+      "qualified": true,
+      "sources": [
+        "AU06",
+        "AU07"
+      ],
+      "reason": "官方活动计划+匿名预约/购买意向两类有限证据，独立需求弱；已过原计划期，重读同帖不增用户/订单"
+    }
+  ],
+  "qualified_candidate_count": 2,
+  "candidate_note": "1个既有续作和1个后续有限建议，其他3项只观察；不足3—5个合格对象，不冒称排名",
+  "sources": [
+    {
+      "id": "AU01",
+      "url": "https://www.sina.cn/news/detail/5370288441132623.html",
+      "published": "2026-11-28",
+      "observed": "2026-12-02",
+      "event_date": "2026-11-28",
+      "access": "partial",
+      "claim_type": "official_self_report",
+      "note": "认证品牌18:00公告企鹅与瑞宝乐园相遇，具体排期依小程序；未核实际演出/到访/销售，图未开"
+    },
+    {
+      "id": "AU02",
+      "url": "https://www.rakuten.co.jp/pop-mart-japan/",
+      "published": null,
+      "observed": "2026-12-02",
+      "access": "partial",
+      "note": "可读目录；集計/レビュー未匹配，当前榜位/评价未知。12/4分类不能推本IP同日新品"
+    },
+    {
+      "id": "AU03",
+      "url": "https://prtimes.jp/main/html/rd/p/000000001.000195044.html",
+      "published": "2026-12-01",
+      "observed": "2026-12-02",
+      "event_date": "2026-12-04",
+      "access": "partial",
+      "claim_type": "official_self_report",
+      "note": "株式会社TOP TOY 12:00公告Gummy Plan日本顺次发售：770JPY含税，6盒4620JPY，6常规+1隐藏，平均3.6×4.2cm，主材PVC，15岁以上。店铺时点/供货可异，不证明已售。日本展开主体不证明MINISO版权；旋转眼是角色介绍，不能套成本PVC SKU可动规格。图未开"
+    },
+    {
+      "id": "AU04",
+      "url": "https://www.tennojizoo.jp/information/49649/",
+      "published": "2026-11-24",
+      "observed": "2026-12-02",
+      "event_date": [
+        "2026-11-28",
+        "2026-12-08"
+      ],
+      "access": "partial",
+      "claim_type": "official_self_report",
+      "note": "11/28追加立体贴纸售罄，计划12/8 10:00线上；旧12/2后店内安排划除。660JPY含税，数量未知，不推8类全售罄，图未开"
+    },
+    {
+      "id": "AU05",
+      "url": "https://www.billboard-japan.com/d_news/detail/167515/2",
+      "published": "2026-11-18",
+      "observed": "2026-12-02",
+      "event_date": [
+        "2026-11-25",
+        "2026-12-02",
+        "2026-12-23"
+      ],
+      "access": "partial",
+      "claim_type": "media_report",
+      "note": "音乐报道计划数码曲、CD及黑胶节点；未播放/看封面，不证明实际播放销量，发布日期在30天扩展窗"
+    },
+    {
+      "id": "AU06",
+      "url": "https://weverse.io/seventeen/notice/40906?hl=ko",
+      "published": null,
+      "observed": "2026-12-02",
+      "event_date": [
+        "2026-11-20",
+        "2026-11-30"
+      ],
+      "access": "partial",
+      "claim_type": "official_self_report",
+      "note": "韩文公开计划期已过，不称仍举办，不从日期推实际闭场/成交；未登录预约"
+    },
+    {
+      "id": "AU07",
+      "url": "https://theqoo.net/seventeen/4418375718",
+      "published": "2026-11-26",
+      "observed": "2026-12-02",
+      "event_date": "2026-11-28",
+      "access": "partial",
+      "claim_type": "user_self_report",
+      "note": "09:03，무명의 더쿠，同一主帖1页，预约与先网购意向；不增独立样本/订单。9条评论只见计数、正文未读，匿名非代表样本"
+    },
+    {
+      "id": "AU08",
+      "url": "https://www.fujitv.co.jp/fujitv/news/20269016.html",
+      "published": "2026-11-19",
+      "observed": "2026-12-02",
+      "event_date": [
+        "2026-12-02",
+        "2026-12-09"
+      ],
+      "access": "partial",
+      "claim_type": "official_self_report",
+      "note": "节目页两夜日期可读，本页スンスン检索未匹配；未观看，不从媒体标题推今晚已演出或受众规模"
+    }
+  ],
+  "search_log": {
+    "queries": [
+      "RiboDiary 瑞宝 2026 12月2日",
+      "名创优品 TOP TOY NOMMI 2026 12月 新品",
+      "サンリオ パペットスンスン 2026 12月2日",
+      "미니틴 2026 12월 팝업 후기"
+    ],
+    "new_ribodiary_user_pages": 0,
+    "new_independent_user_count": 0,
+    "rechecked_miniteen_main_posts": 1,
+    "comments_body_read": 0,
+    "xiaohongshu": {
+      "queries": [
+        {
+          "query": "RiboDiary 品牌介绍",
+          "executed": false,
+          "status": "blocked"
+        },
+        {
+          "query": "RiboDiary 产品汇总",
+          "executed": false,
+          "status": "blocked"
+        }
+      ],
+      "reason": "当前授权浏览器bootstrap返回Unknown tool(browser.js)，停止依赖，不绕过",
+      "read_pages": 0,
+      "accounts": []
+    },
+    "sanrio_xiaohongshu": "skipped_by_user",
+    "excluded": [
+      "旧年集团财报/其他IP数字不移用",
+      "官方计划/媒体转载不算独立需求",
+      "旧用户主帖不重复增加样本",
+      "音乐和节目供给节点不是销量或热度排名"
+    ]
+  },
+  "mechanisms": [
+    {
+      "claim": "群像故事延展到商品、音乐和线下相遇",
+      "evidence": "既有官方配置与本轮AU01公告",
+      "strength": "官方供给/内容证据较强，促购/陪伴/复购因果仍弱"
+    },
+    {
+      "claim": "成员偏好与随机抽取之间的张力",
+      "evidence": "历史少量独立用户自述，保留原采样日",
+      "strength": "弱，不能推整体销量"
+    }
+  ],
+  "next_checkpoint": "先从GitHub读取本记录和12/1完整档案；如环境可用，核对/恢复V67/V68真实文件并再看图，不能仅凭文件名假定图仍在。若无法恢复则如实记录资产缺失，保留原实测文本与观察；同一V04继续修额脸/腮/头身裤腿/左臂与均匀平涂，不换对象，不进3D/毛绒。",
+  "aesthetic_approval": false
+}
