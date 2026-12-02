@@ -117,7 +117,7 @@
     "json": "parsed",
     "html": "paired tags unique IDs anchors passed",
     "prompt_fulltext": "actual inputs equal JSON/TXT; formal V2 unchanged",
-    "images": "WebP q80 max768; V67 23852B and V68 20980B; files not uploaded",
+    "images": "WebP q80 max768；两张压缩图大小为20980B与23852B，当前无法复核版本映射及SHA，文件未上传。",
     "source_of_truth": "本轮从GitHub重新取得规则、索引、43张卡及12/1检查点"
   },
   "candidates": [
